@@ -5,3 +5,17 @@
   /// @label CPI escalation factor
   /// @unit factor
   calc[n] fct = (1+{{cpi_rt_1}})^INT(YEARFRAC({{fin_close_dt_2}},{{end[n]}}))
+
+
+# h_rpi_escalation: RPI ESCALATION
+
+  /// @label RPI escalation factor
+  /// @unit factor
+  calc[n] rpi_fct = (1+{{rpi_rt_1}})^INT(YEARFRAC({{fin_close_dt_2}},{{end[n]}}))
+
+
+# h_om_blended_escalation: O&M FEE BLENDED ESCALATION
+
+  /// @label O&M fee blended escalation factor
+  /// @unit factor
+  calc[n] om_blend_fct = {{om_cpi_wt_1}}*{{fct[n]}}+(1-{{om_cpi_wt_1}})*{{rpi_fct[n]}}

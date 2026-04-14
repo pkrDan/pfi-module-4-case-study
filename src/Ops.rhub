@@ -129,7 +129,7 @@
 
     /// @label O&M fee
     /// @unit $ 000s
-    calc[n] o_m_fee = {{o_m_fee_qtr_1}}*{{mos_mdl_prd[n]}}/{{length_op_prd}}*{{fct[n]}}*{{op_prd_flag[n]}}
+    calc[n] o_m_fee = {{o_m_fee_qtr_1}}*{{mos_mdl_prd[n]}}/{{length_op_prd}}*{{om_blend_fct[n]}}*{{op_prd_flag[n]}}
 
   ## h_reimbcst: Reimbursable costs
 

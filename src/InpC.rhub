@@ -103,6 +103,14 @@
   /// @unit % p.a.
   input cpi_rt_1 = [0.025]
 
+  /// @label RPI escalation rate
+  /// @unit % p.a.
+  input rpi_rt_1 = [0.03]
+
+  /// @label O&M fee CPI weight
+  /// @unit %
+  input om_cpi_wt_1 = [0.5]
+
 
 # h_rev_assumptions: REVENUE ASSUMPTIONS
 
