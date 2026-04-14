@@ -1,0 +1,68 @@
+// HYBRID TIMELINE: MONTHLY (PERIODS 1-47) [2026-2029], then QUARTERLY (PERIODS 48-182) [2029-2063]
+
+# h_equity_irr: EQUITY IRR
+
+  /// @label Equity investment cashflow for IRR
+  /// @unit $ 000s
+  calc[n] invst_cashflow = -1*{{drwdn_dur_const[n]}}+{{flag[n]}}*{{small_negative_val_irr}}
+
+  /// @label Blended returns to equity
+  /// @unit $ 000s
+  calc[n] blended_returns = {{pd_pos[n]}}+{{shcap_redemption_pos[n]}}
+
+  /// @label Equity cashflow for IRR
+  /// @unit $ 000s
+  calc[n] cashflow = {{invst_cashflow[n]}}+{{blended_returns[n]}}
+
+  /// @label Equity IRR
+  /// @unit %
+  calc equity_irr = XIRR({{cashflow[:]}},{{end[:]}})
+
+
+# h_llcr: LLCR
+
+  /// @label CFADS restricted to debt term
+  /// @unit $ 000s
+  calc[n] cfads_restricted_debt_term = {{cashflow_avail_senior_debt_2[n]}}*{{senior_debt_ln_life_flag[n]}}
+
+  /// @label Rolling PV of CFADS over debt term
+  /// @unit $ 000s
+  calc[n] rolling_pv_cfads_over_debt_term = ({{cfads_restricted_debt_term[n+1]}}+{{rolling_pv_cfads_over_debt_term[n+1]}})/(1+{{prd_disc_rt[n+1]}})
+
+  /// @label Rolling LLCR
+  /// @unit ratio
+  calc[n] rolling_llcr = IF({{llcr_date_flag[n]}}=1,{{rolling_pv_cfads_over_debt_term[n]}}/{{bal[n]}},"na")
+
+  /// @label Minimum LLCR
+  /// @unit ratio
+  calc minimum_llcr = MINIFS({{rolling_llcr[:]}},{{rolling_llcr[:]}},">0")
+
+
+# h_debt_svc_cover_rt: DEBT SERVICE COVER RATIO
+
+  /// @label Senior debt service POS
+  /// @unit $ 000s
+  calc[n] senior_pos = {{hrpmtprdint.pos[n]}}+{{hsculptedprincipalrpmt.pos[n]}}
+
+  /// @label Historic DSCR
+  /// @unit ratio
+  calc[n] historic_dscr = IF({{senior_debt_ln_life_flag[n]}}=1,{{cashflow_avail_senior_debt_2[n]}}/{{senior_pos[n]}},"na")
+
+  /// @label Minimum historic DSCR
+  /// @unit ratio
+  calc min_historic_dscr = MIN({{historic_dscr[:]}})
+
+  /// @label Average historic DSCR
+  /// @unit ratio
+  calc avg_historic_dscr = AVERAGE({{historic_dscr[:]}})
+
+
+# h_avg_cst_debt: AVERAGE COST OF DEBT
+
+  /// @label Senior debt cashflow for avg cost
+  /// @unit $ 000s
+  calc[n] senior_cashflow = -1*{{senior_debt_drwdn[n]}}+{{hfinancingcosts.pos[n]}}+{{senior_pos[n]}}+{{flag[n]}}*{{small_negative_val_irr}}
+
+  /// @label Senior debt average cost
+  /// @unit %
+  calc senior = XIRR({{senior_cashflow[:]}},{{end[:]}})
