@@ -49,12 +49,18 @@
     /// @unit $ 000s
     calc[n] pwa_infrastructure_const_cst = {{pwa_infrastructure_cst_1}}/{{months_in_year}}*{{mos_mdl_prd[n]}}*{{hpwalst12mosconstflag.constprd[n]}}*{{pwa_active_switch_1}}
 
+  ## h_lease_cst_const: Lease cost during construction
+
+    /// @label Lease cost during construction
+    /// @unit $ 000s
+    calc[n] lease_cst_dur_const = {{lease_cst_const_ann_1}}/{{months_in_year}}*{{hconstprdflag.constprd[n]}}
+
 
 # h_const_cst: CONSTRUCTION COSTS
 
   /// @label Construction costs POS
   /// @unit $ 000s
-  calc[n] pos = SUM(§{{epc_base_cost[n]}}, {{epc_contingency[n]}}, {{spv_cst_dur_const[n]}}, {{hinsurance.cst[n]}}, {{devcst[n]}}, {{development_fee[n]}}, {{o_m_mob[n]}}, {{pwa_infrastructure_const_cst[n]}}§)
+  calc[n] pos = SUM(§{{epc_base_cost[n]}}, {{epc_contingency[n]}}, {{spv_cst_dur_const[n]}}, {{hinsurance.cst[n]}}, {{devcst[n]}}, {{development_fee[n]}}, {{o_m_mob[n]}}, {{pwa_infrastructure_const_cst[n]}}, {{lease_cst_dur_const[n]}}§)
 
   /// @label Construction costs
   /// @unit $ 000s

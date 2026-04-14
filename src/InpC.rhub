@@ -258,6 +258,26 @@
   /// @unit $ 000s p.a.
   input hoverheadassumptions.bank_charges_1 = [2.5]
 
+  /// @label Lease cost during construction
+  /// @unit $ 000s p.a.
+  input lease_cst_const_ann_1 = [30]
+
+  /// @label Lease cost during operations (fixed)
+  /// @unit $ 000s p.a.
+  input lease_cst_ops_ann_1 = [50]
+
+  /// @label Lease cost revenue share base rate
+  /// @unit %
+  input lease_rev_share_base_1 = [0.015]
+
+  /// @label Lease cost revenue share higher rate
+  /// @unit %
+  input lease_rev_share_higher_1 = [0.025]
+
+  /// @label Lease cost revenue threshold per quarter
+  /// @unit $ 000s
+  input lease_rev_threshold_qtr_1 = [10000]
+
 
 # h_working_cap_assumptions: WORKING CAPITAL ASSUMPTIONS
 
@@ -267,7 +287,7 @@
 
   /// @label Accounts payable lag
   /// @unit months
-  input ap_lag_2 = [1]
+  input ap_lag_2 = [2]
 
 
 # h_financing: FINANCING

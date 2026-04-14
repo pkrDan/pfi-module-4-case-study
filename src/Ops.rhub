@@ -210,11 +210,29 @@
     /// @unit $ 000s
     calc[n] bank_charges = {{hoverheadassumptions.bank_charges_1}}/{{num_prds_yr}}*{{mos_mdl_prd[n]}}/{{length_op_prd}}*{{fct[n]}}*{{op_prd_flag[n]}}
 
+  ## h_lease_cost: Lease cost
+
+    /// @label Lease cost fixed
+    /// @unit $ 000s
+    calc[n] lease_cst_fixed = {{lease_cst_ops_ann_1}}/{{num_prds_yr}}*{{mos_mdl_prd[n]}}/{{length_op_prd}}*{{fct[n]}}*{{op_prd_flag[n]}}
+
+    /// @label Lease cost revenue share base
+    /// @unit $ 000s
+    calc[n] lease_cst_rev_base = {{lease_rev_share_base_1}}*MIN({{revenue[n]}},{{lease_rev_threshold_qtr_1}}*{{mos_mdl_prd[n]}}/{{length_op_prd}})*{{op_prd_flag[n]}}
+
+    /// @label Lease cost revenue share excess
+    /// @unit $ 000s
+    calc[n] lease_cst_rev_excess = {{lease_rev_share_higher_1}}*MAX({{revenue[n]}}-{{lease_rev_threshold_qtr_1}}*{{mos_mdl_prd[n]}}/{{length_op_prd}},0)*{{op_prd_flag[n]}}
+
+    /// @label Lease cost
+    /// @unit $ 000s
+    calc[n] lease_cst_total = {{lease_cst_fixed[n]}}+{{lease_cst_rev_base[n]}}+{{lease_cst_rev_excess[n]}}
+
   ## h_total_overheads: Total overheads
 
     /// @label Overheads
     /// @unit $ 000s
-    calc[n] overheads = SUM(§{{rates[n]}}, {{msa[n]}}, {{insurance[n]}}, {{contingency[n]}}, {{rent[n]}}, {{legals_professional[n]}}, {{water_costs[n]}}, {{fuel_testing[n]}}, {{ea_permit_fee[n]}}, {{annual_audit[n]}}, {{opex_contg[n]}}, {{rnt_surface_water_drainage[n]}}, {{telephones_bnkchrg[n]}}, {{bank_charges[n]}}§)
+    calc[n] overheads = SUM(§{{rates[n]}}, {{msa[n]}}, {{insurance[n]}}, {{contingency[n]}}, {{rent[n]}}, {{legals_professional[n]}}, {{water_costs[n]}}, {{fuel_testing[n]}}, {{ea_permit_fee[n]}}, {{annual_audit[n]}}, {{opex_contg[n]}}, {{rnt_surface_water_drainage[n]}}, {{telephones_bnkchrg[n]}}, {{bank_charges[n]}}, {{lease_cst_total[n]}}§)
 
 
 # h_tot_op_expd: TOTAL OPERATING EXPENDITURE

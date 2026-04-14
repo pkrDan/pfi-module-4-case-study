@@ -7,64 +7,65 @@
 {"id":"development_fee","value":"development_fee (183 values): [0]: 0, [45]: 0, [91]: 0, [137]: 0, [182]: 0 | Stats: min: 0, max: 0, sum: 0"}
 {"id":"o_m_mob","value":"o_m_mob (183 values): [0]: 0, [45]: 0, [91]: 0, [137]: 0, [182]: 0 | Stats: min: 0, max: 650, sum: 650, avg: 650"}
 {"id":"pwa_infrastructure_const_cst","value":"pwa_infrastructure_const_cst (183 values): [0]: 0, [45]: 1833.3333, [91]: 0, [137]: 0, [182]: 0 | Stats: min: 0, max: 1833.3333, sum: 22000, avg: 1833.3333"}
-{"id":"pos","value":"pos (183 values): [0]: 0, [45]: 8847.9675, [91]: 0, [137]: 0, [182]: 0 | Stats: min: 0, max: 31600, sum: 344900, avg: 8020.9302"}
-{"id":"const_cst","value":"const_cst (183 values): [0]: 0, [45]: -8847.9675, [91]: 0, [137]: 0, [182]: 0 | Stats: min: -31600, max: 0, sum: -344900, avg: -8020.9302"}
-{"id":"sum_pos","value":344900}
-{"id":"shcap_redemption_pos","value":"shcap_redemption_pos (183 values): [0]: 0, [45]: 0, [91]: 0, [137]: 0, [182]: 0 | Stats: min: 0, max: 108708.2114, sum: 108708.2114, avg: 108708.2114"}
-{"id":"shcap_redemption","value":"shcap_redemption (183 values): [0]: 0, [45]: 0, [91]: 0, [137]: 0, [182]: 0 | Stats: min: -108708.2114, max: 0, sum: -108708.2114, avg: -108708.2114"}
-{"id":"shcap_bal_beg","value":"shcap_bal_beg (183 values): [0]: 0, [45]: 101621.6078, [91]: 108708.2114, [137]: 108708.2114, [182]: 0 | Stats: min: 0, max: 108708.2114, sum: 1.33e+7, avg: 93767.1581"}
-{"id":"shcap_bal","value":"shcap_bal (183 values): [0]: 0, [45]: 103920.8783, [91]: 108708.2114, [137]: 108708.2114, [182]: 0 | Stats: min: 0, max: 108708.2114, sum: 1.33e+7, avg: 93767.1581"}
-{"id":"hretearnings.bal_beg","value":"hretearnings.bal_beg (183 values): [0]: 0, [45]: 33116.1555, [91]: 0, [137]: 0, [182]: 0 | Stats: min: 0, max: 41286.8254, sum: 777423.4767, avg: 16196.3224"}
-{"id":"hretearnings.bal","value":"hretearnings.bal (183 values): [0]: 0, [45]: 35869.316, [91]: 0, [137]: 0, [182]: 0 | Stats: min: 0, max: 41286.8254, sum: 777423.4767, avg: 16196.3224"}
-{"id":"cshbal_beg","value":"cshbal_beg (183 values): [0]: 0, [45]: 0, [91]: 21659.5141, [137]: 65045.3912, [182]: 0 | Stats: min: 0, max: 101874.1983, sum: 2.23e+6, avg: 28275.7613"}
-{"id":"cshbal","value":"cshbal (183 values): [0]: 0, [45]: 0, [91]: 21933.8388, [137]: 68684.4288, [182]: 0 | Stats: min: 0, max: 101874.1983, sum: 2.23e+6, avg: 28275.7613"}
-{"id":"earnings_avail_dividend","value":"earnings_avail_dividend (183 values): [0]: 0, [45]: 35869.316, [91]: 3598.9766, [137]: 5052.641, [182]: 0 | Stats: min: 0, max: 43165.8501, sum: 1.20e+6, avg: 9398.3047"}
-{"id":"csh_avail","value":"csh_avail (183 values): [0]: 0, [45]: 0, [91]: 25532.8153, [137]: 73737.0699, [182]: 0 | Stats: min: 0, max: 107535.1141, sum: 2.66e+6, avg: 26330.1453"}
-{"id":"pd_pos","value":"pd_pos (183 values): [0]: 0, [45]: 0, [91]: 3598.9766, [137]: 5052.641, [182]: 0 | Stats: min: 0, max: 7043.2076, sum: 425559.531, avg: 4213.4607"}
-{"id":"dividends_paid","value":"dividends_paid (183 values): [0]: 0, [45]: 0, [91]: -3598.9766, [137]: -5052.641, [182]: 0 | Stats: min: -7043.2076, max: 0, sum: -425559.531, avg: -4213.4607"}
+{"id":"lease_cst_dur_const","value":"lease_cst_dur_const (183 values): [0]: 0, [45]: 2.5, [91]: 0, [137]: 0, [182]: 0 | Stats: min: 0, max: 2.5, sum: 105, avg: 2.5"}
+{"id":"pos","value":"pos (183 values): [0]: 0, [45]: 8850.4675, [91]: 0, [137]: 0, [182]: 0 | Stats: min: 0, max: 31602.5, sum: 345005, avg: 8023.3721"}
+{"id":"const_cst","value":"const_cst (183 values): [0]: 0, [45]: -8850.4675, [91]: 0, [137]: 0, [182]: 0 | Stats: min: -31602.5, max: 0, sum: -345005, avg: -8023.3721"}
+{"id":"sum_pos","value":345005}
+{"id":"shcap_redemption_pos","value":"shcap_redemption_pos (183 values): [0]: 0, [45]: 0, [91]: 0, [137]: 0, [182]: 0 | Stats: min: 0, max: 115366.9503, sum: 115366.9503, avg: 115366.9503"}
+{"id":"shcap_redemption","value":"shcap_redemption (183 values): [0]: 0, [45]: 0, [91]: 0, [137]: 0, [182]: 0 | Stats: min: -115366.9503, max: 0, sum: -115366.9503, avg: -115366.9503"}
+{"id":"shcap_bal_beg","value":"shcap_bal_beg (183 values): [0]: 0, [45]: 107855.1718, [91]: 115366.9503, [137]: 115366.9503, [182]: 0 | Stats: min: 0, max: 115366.9503, sum: 1.41e+7, avg: 99523.5261"}
+{"id":"shcap_bal","value":"shcap_bal (183 values): [0]: 0, [45]: 110290.9858, [91]: 115366.9503, [137]: 115366.9503, [182]: 0 | Stats: min: 0, max: 115366.9503, sum: 1.41e+7, avg: 99523.5261"}
+{"id":"hretearnings.bal_beg","value":"hretearnings.bal_beg (183 values): [0]: 0, [45]: 33116.1555, [91]: 0, [137]: 0, [182]: 0 | Stats: min: 0, max: 41286.8254, sum: 756578.8296, avg: 16097.4219"}
+{"id":"hretearnings.bal","value":"hretearnings.bal (183 values): [0]: 0, [45]: 35869.316, [91]: 0, [137]: 0, [182]: 0 | Stats: min: 0, max: 41286.8254, sum: 756578.8296, avg: 16097.4219"}
+{"id":"cshbal_beg","value":"cshbal_beg (183 values): [0]: 0, [45]: 0, [91]: 25480.1364, [137]: 74023.8475, [182]: 0 | Stats: min: 0, max: 111001.0771, sum: 2.72e+6, avg: 33958.188"}
+{"id":"cshbal","value":"cshbal (183 values): [0]: 0, [45]: 0, [91]: 25881.5301, [137]: 77717.6699, [182]: 0 | Stats: min: 0, max: 111001.0771, sum: 2.72e+6, avg: 33958.188"}
+{"id":"earnings_avail_dividend","value":"earnings_avail_dividend (183 values): [0]: 0, [45]: 35869.316, [91]: 3399.8684, [137]: 4753.5627, [182]: 0 | Stats: min: 0, max: 43042.117, sum: 1.16e+6, avg: 9065.077"}
+{"id":"csh_avail","value":"csh_avail (183 values): [0]: 0, [45]: 0, [91]: 29281.3984, [137]: 82471.2326, [182]: 0 | Stats: min: 0, max: 116338.1402, sum: 3.12e+6, avg: 30895.1096"}
+{"id":"pd_pos","value":"pd_pos (183 values): [0]: 0, [45]: 0, [91]: 3399.8684, [137]: 4753.5627, [182]: 0 | Stats: min: 0, max: 6707.2597, sum: 403751.0288, avg: 3997.5349"}
+{"id":"dividends_paid","value":"dividends_paid (183 values): [0]: 0, [45]: 0, [91]: -3399.8684, [137]: -4753.5627, [182]: 0 | Stats: min: -6707.2597, max: 0, sum: -403751.0288, avg: -3997.5349"}
 {"id":"fct","value":"fct (183 values): [0]: 1, [45]: 1.0769, [91]: 1.413, [137]: 1.9003, [182]: 2.4933 | Stats: min: 1, max: 2.4933, sum: 277.8351, avg: 1.5182"}
-{"id":"financed","value":"financed (183 values): [0]: 0, [45]: 7032.538, [91]: 0, [137]: 0, [182]: 0 | Stats: min: 0, max: 31807.7732, sum: 332494.4209, avg: 7732.4284"}
-{"id":"tot_financed","value":332494.420877}
-{"id":"eq_pro_rata_drwdn","value":"eq_pro_rata_drwdn (183 values): [0]: 0, [45]: 2299.2705, [91]: 0, [137]: 0, [182]: 0 | Stats: min: 0, max: 10399.4711, sum: 108708.2114, avg: 2528.0979"}
-{"id":"drwdn_dur_const","value":"drwdn_dur_const (183 values): [0]: 0, [45]: 2299.2705, [91]: 0, [137]: 0, [182]: 0 | Stats: min: 0, max: 10399.4711, sum: 108708.2114, avg: 2528.0979"}
+{"id":"financed","value":"financed (183 values): [0]: 0, [45]: 7008.4012, [91]: 0, [137]: 0, [182]: 0 | Stats: min: 0, max: 31809.9097, sum: 331937.4513, avg: 7719.4756"}
+{"id":"tot_financed","value":331937.451324}
+{"id":"eq_pro_rata_drwdn","value":"eq_pro_rata_drwdn (183 values): [0]: 0, [45]: 2435.8139, [91]: 0, [137]: 0, [182]: 0 | Stats: min: 0, max: 11055.7343, sum: 115366.9503, avg: 2682.9523"}
+{"id":"drwdn_dur_const","value":"drwdn_dur_const (183 values): [0]: 0, [45]: 2435.8139, [91]: 0, [137]: 0, [182]: 0 | Stats: min: 0, max: 11055.7343, sum: 115366.9503, avg: 2682.9523"}
 {"id":"all_rpmt_prd_intrt","value":0.04}
 {"id":"prd_disc_rt","value":"prd_disc_rt (183 values): [0]: 0.0034, [45]: 0.0034, [91]: 0.0102, [137]: 0.0101, [182]: 0.0102 | Stats: min: 0.0031, max: 0.0102, sum: 1.5319, avg: 0.0084"}
 {"id":"disc_fct","value":"disc_fct (183 values): [0]: 0, [45]: 0, [91]: 0.6413, [137]: 0.4032, [182]: 0.256 | Stats: min: 0, max: 1, sum: 74.3433, avg: 0.5466"}
-{"id":"cfads_sizing","value":"cfads_sizing (183 values): [0]: 0, [45]: 0, [91]: 6632.2507, [137]: 8691.6786, [182]: 0 | Stats: min: 0, max: 9371.1966, sum: 697886.5888, avg: 6909.7682"}
-{"id":"svc_target_rt","value":"svc_target_rt (183 values): [0]: 0, [45]: 0, [91]: 4737.3219, [137]: 0, [182]: 0 | Stats: min: 0, max: 5631.1871, sum: 324912.6423, avg: 4512.6756"}
-{"id":"debt_capacity","value":223786.209499}
-{"id":"leverage_1","value":0.673053}
-{"id":"leverage_2","value":0.673053}
-{"id":"senior_debt_drwdn","value":"senior_debt_drwdn (183 values): [0]: 0, [45]: 4733.2675, [91]: 0, [137]: 0, [182]: 0 | Stats: min: 0, max: 21408.302, sum: 223786.2095, avg: 5204.3305"}
-{"id":"bal_beg","value":"bal_beg (183 values): [0]: 0, [45]: 209197.7608, [91]: 127307.5193, [137]: 0, [182]: 0 | Stats: min: 0, max: 223786.2095, sum: 1.50e+7, avg: 131587.7332"}
-{"id":"bal","value":"bal (183 values): [0]: 0, [45]: 213931.0283, [91]: 123871.5631, [137]: 0, [182]: 0 | Stats: min: 0, max: 223786.2095, sum: 1.50e+7, avg: 131587.7332"}
-{"id":"hrpmtprdint.pos","value":"hrpmtprdint.pos (183 values): [0]: 0, [45]: 0, [91]: 1301.3658, [137]: 0, [182]: 0 | Stats: min: 0, max: 2260.4101, sum: 101126.4328, avg: 1404.5338"}
-{"id":"senior_debt_rpmt_prd_int","value":"senior_debt_rpmt_prd_int (183 values): [0]: 0, [45]: 0, [91]: -1301.3658, [137]: 0, [182]: 0 | Stats: min: -2260.4101, max: 0, sum: -101126.4328, avg: -1404.5338"}
-{"id":"hsculptedprincipalrpmt.pos","value":"hsculptedprincipalrpmt.pos (183 values): [0]: 0, [45]: 0, [91]: 3435.9562, [137]: 0, [182]: 0 | Stats: min: 0, max: 5574.2063, sum: 223786.2095, avg: 3108.1418"}
-{"id":"senior_debt_sculpted_rpmt","value":"senior_debt_sculpted_rpmt (183 values): [0]: 0, [45]: 0, [91]: -3435.9562, [137]: 0, [182]: 0 | Stats: min: -5574.2063, max: 0, sum: -223786.2095, avg: -3108.1418"}
+{"id":"cfads_sizing","value":"cfads_sizing (183 values): [0]: 0, [45]: 0, [91]: 6380.1134, [137]: 8447.3851, [182]: 0 | Stats: min: 0, max: 9043.5206, sum: 671794.6233, avg: 6651.4319"}
+{"id":"svc_target_rt","value":"svc_target_rt (183 values): [0]: 0, [45]: 0, [91]: 4557.2239, [137]: 0, [182]: 0 | Stats: min: 0, max: 5403.6295, sum: 313970.4401, avg: 4360.7006"}
+{"id":"debt_capacity","value":216570.501066}
+{"id":"leverage_1","value":0.652444}
+{"id":"leverage_2","value":0.652444}
+{"id":"senior_debt_drwdn","value":"senior_debt_drwdn (183 values): [0]: 0, [45]: 4572.5873, [91]: 0, [137]: 0, [182]: 0 | Stats: min: 0, max: 20754.1754, sum: 216570.5011, avg: 5036.5233"}
+{"id":"bal_beg","value":"bal_beg (183 values): [0]: 0, [45]: 202469.1522, [91]: 122493.9184, [137]: 0, [182]: 0 | Stats: min: 0, max: 216570.5011, sum: 1.45e+7, avg: 126972.1591"}
+{"id":"bal","value":"bal (183 values): [0]: 0, [45]: 207041.7394, [91]: 119188.8546, [137]: 0, [182]: 0 | Stats: min: 0, max: 216570.5011, sum: 1.45e+7, avg: 126972.1591"}
+{"id":"hrpmtprdint.pos","value":"hrpmtprdint.pos (183 values): [0]: 0, [45]: 0, [91]: 1252.1601, [137]: 0, [182]: 0 | Stats: min: 0, max: 2179.2807, sum: 97399.9391, avg: 1352.7769"}
+{"id":"senior_debt_rpmt_prd_int","value":"senior_debt_rpmt_prd_int (183 values): [0]: 0, [45]: 0, [91]: -1252.1601, [137]: 0, [182]: 0 | Stats: min: -2179.2807, max: 0, sum: -97399.9391, avg: -1352.7769"}
+{"id":"hsculptedprincipalrpmt.pos","value":"hsculptedprincipalrpmt.pos (183 values): [0]: 0, [45]: 0, [91]: 3305.0638, [137]: 0, [182]: 0 | Stats: min: 0, max: 5348.9514, sum: 216570.5011, avg: 3007.9236"}
+{"id":"senior_debt_sculpted_rpmt","value":"senior_debt_sculpted_rpmt (183 values): [0]: 0, [45]: 0, [91]: -3305.0638, [137]: 0, [182]: 0 | Stats: min: -5348.9514, max: 0, sum: -216570.5011, avg: -3007.9236"}
 {"id":"upfront_fee","value":"upfront_fee (183 values): [0]: 0, [45]: 0, [91]: 0, [137]: 0, [182]: 0 | Stats: min: 0, max: 2600, sum: 2600, avg: 2600"}
-{"id":"undrawn","value":"undrawn (183 values): [0]: 260000, [45]: 50802.2392, [91]: 132692.4807, [137]: 260000, [182]: 260000 | Stats: min: 36213.7905, max: 260000, sum: 3.26e+7, avg: 178027.3137"}
-{"id":"commitment_fee","value":"commitment_fee (183 values): [0]: 0, [45]: 38.2781, [91]: 0, [137]: 0, [182]: 0 | Stats: min: 0, max: 193.0375, sum: 4362.1862, avg: 103.8616"}
+{"id":"undrawn","value":"undrawn (183 values): [0]: 260000, [45]: 57530.8478, [91]: 137506.0816, [137]: 260000, [182]: 260000 | Stats: min: 43429.4989, max: 260000, sum: 3.31e+7, avg: 180902.5894"}
+{"id":"commitment_fee","value":"commitment_fee (183 values): [0]: 0, [45]: 43.3479, [91]: 0, [137]: 0, [182]: 0 | Stats: min: 0, max: 193.1252, sum: 4479.8194, avg: 106.6624"}
 {"id":"all_intrt","value":0.045}
-{"id":"int_dur_const","value":"int_dur_const (183 values): [0]: 0, [45]: 810.6413, [91]: 0, [137]: 0, [182]: 0 | Stats: min: 0, max: 847.0584, sum: 19165.8996, avg: 456.3309"}
-{"id":"hfinancingcosts.pos","value":"hfinancingcosts.pos (183 values): [0]: 0, [45]: 848.9194, [91]: 0, [137]: 0, [182]: 0 | Stats: min: 0, max: 2600, sum: 26128.0858, avg: 607.6299"}
-{"id":"financing_costs","value":"financing_costs (183 values): [0]: 0, [45]: -848.9194, [91]: 0, [137]: 0, [182]: 0 | Stats: min: -2600, max: 0, sum: -26128.0858, avg: -607.6299"}
-{"id":"ebitda","value":"ebitda (183 values): [0]: 0, [45]: 2753.1605, [91]: 8610.6232, [137]: 8762.9219, [182]: 0 | Stats: min: 0, max: 10753.4884, sum: 897714.0495, avg: 7068.6146"}
-{"id":"ebit","value":"ebit (183 values): [0]: 0, [45]: 2753.1605, [91]: 4900.3423, [137]: 5052.641, [182]: 0 | Stats: min: 0, max: 7043.2076, sum: 526685.9638, avg: 4147.1336"}
-{"id":"pft_before_tax","value":"pft_before_tax (183 values): [0]: 0, [45]: 2753.1605, [91]: 3598.9766, [137]: 5052.641, [182]: 0 | Stats: min: 0, max: 7043.2076, sum: 425559.531, avg: 3350.8624"}
-{"id":"pft_after_tax","value":"pft_after_tax (183 values): [0]: 0, [45]: 2753.1605, [91]: 3598.9766, [137]: 5052.641, [182]: 0 | Stats: min: 0, max: 7043.2076, sum: 425559.531, avg: 3350.8624"}
-{"id":"additions_ret_earnings","value":"additions_ret_earnings (183 values): [0]: 0, [45]: 2753.1605, [91]: 0, [137]: 0, [182]: 0 | Stats: min: -3123.7322, max: 3123.7322, sum: -0, avg: -0"}
-{"id":"hcfstatement.op_cashflow","value":"hcfstatement.op_cashflow (183 values): [0]: 0, [45]: 2664.3489, [91]: 8610.6232, [137]: 8691.6786, [182]: 0 | Stats: min: 0, max: 10753.4884, sum: 897714.0495, avg: 7068.6146"}
-{"id":"hcfstatement.cashflow_avail_senior_debt","value":"hcfstatement.cashflow_avail_senior_debt (183 values): [0]: 0, [45]: 0, [91]: 8610.6232, [137]: 8691.6786, [182]: 0 | Stats: min: 0, max: 10753.4884, sum: 859180.3846, avg: 8506.7365"}
-{"id":"cf_avail_dsra","value":"cf_avail_dsra (183 values): [0]: 0, [45]: 0, [91]: 3873.3012, [137]: 8691.6786, [182]: 0 | Stats: min: 0, max: 10753.4884, sum: 534267.7424, avg: 5289.7796"}
-{"id":"cashflow_avail_shln","value":"cashflow_avail_shln (183 values): [0]: 0, [45]: 0, [91]: 3873.3012, [137]: 8691.6786, [182]: 0 | Stats: min: 0, max: 10753.4884, sum: 534267.7424, avg: 5289.7796"}
-{"id":"cashflow_avail_shcap_redemption","value":"cashflow_avail_shcap_redemption (183 values): [0]: 0, [45]: 0, [91]: 3873.3012, [137]: 8691.6786, [182]: 0 | Stats: min: 0, max: 10753.4884, sum: 534267.7424, avg: 5289.7796"}
-{"id":"cf_avail_divd","value":"cf_avail_divd (183 values): [0]: 0, [45]: 0, [91]: 3873.3012, [137]: 8691.6786, [182]: 0 | Stats: min: -99337.0148, max: 10753.4884, sum: 425559.531, avg: 4213.4607"}
-{"id":"net_cash_flow","value":"net_cash_flow (183 values): [0]: 0, [45]: 0, [91]: 274.3247, [137]: 3639.0376, [182]: 0 | Stats: min: -101874.1983, max: 4630.8717, sum: -0, avg: -0"}
-{"id":"non_cur_ast","value":"non_cur_ast (183 values): [0]: 0, [45]: 350968.0621, [91]: 207775.728, [137]: 37102.8086, [182]: 0 | Stats: min: 0, max: 371028.0858, sum: 2.65e+7, avg: 186850.8014"}
-{"id":"current_assets","value":"current_assets (183 values): [0]: 0, [45]: 2927.7923, [91]: 26393.5068, [137]: 73739.7367, [182]: 0 | Stats: min: 0, max: 107243.7963, sum: 2.73e+6, avg: 21508.7084"}
-{"id":"total_assets","value":"total_assets (183 values): [0]: 0, [45]: 353895.8544, [91]: 234169.2348, [137]: 110842.5453, [182]: 0 | Stats: min: 0, max: 373955.878, sum: 2.93e+7, avg: 204646.2921"}
-{"id":"tot_liab","value":"tot_liab (183 values): [0]: 0, [45]: 353895.8544, [91]: 234169.2348, [137]: 110842.5453, [182]: 0 | Stats: min: 0, max: 373955.878, sum: 2.93e+7, avg: 204646.2921"}
+{"id":"int_dur_const","value":"int_dur_const (183 values): [0]: 0, [45]: 784.568, [91]: 0, [137]: 0, [182]: 0 | Stats: min: 0, max: 819.7769, sum: 18560.9286, avg: 441.9269"}
+{"id":"hfinancingcosts.pos","value":"hfinancingcosts.pos (183 values): [0]: 0, [45]: 827.9159, [91]: 0, [137]: 0, [182]: 0 | Stats: min: 0, max: 2600, sum: 25640.748, avg: 596.2965"}
+{"id":"financing_costs","value":"financing_costs (183 values): [0]: 0, [45]: -827.9159, [91]: 0, [137]: 0, [182]: 0 | Stats: min: -2600, max: 0, sum: -25640.748, avg: -596.2965"}
+{"id":"ebitda","value":"ebitda (183 values): [0]: 0, [45]: 2753.1605, [91]: 8358.4859, [137]: 8460.0202, [182]: 0 | Stats: min: 0, max: 10413.7172, sum: 871796.7158, avg: 6864.5411"}
+{"id":"ebit","value":"ebit (183 values): [0]: 0, [45]: 2753.1605, [91]: 4652.0284, [137]: 4753.5627, [182]: 0 | Stats: min: 0, max: 6707.2597, sum: 501150.9678, avg: 3946.0706"}
+{"id":"pft_before_tax","value":"pft_before_tax (183 values): [0]: 0, [45]: 2753.1605, [91]: 3399.8684, [137]: 4753.5627, [182]: 0 | Stats: min: 0, max: 6707.2597, sum: 403751.0288, avg: 3179.142"}
+{"id":"pft_after_tax","value":"pft_after_tax (183 values): [0]: 0, [45]: 2753.1605, [91]: 3399.8684, [137]: 4753.5627, [182]: 0 | Stats: min: 0, max: 6707.2597, sum: 403751.0288, avg: 3179.142"}
+{"id":"additions_ret_earnings","value":"additions_ret_earnings (183 values): [0]: 0, [45]: 2753.1605, [91]: 0, [137]: 0, [182]: 0 | Stats: min: -2905.5232, max: 2753.1605, sum: 0, avg: 0"}
+{"id":"hcfstatement.op_cashflow","value":"hcfstatement.op_cashflow (183 values): [0]: 0, [45]: 2669.9821, [91]: 8358.4859, [137]: 8447.3851, [182]: 0 | Stats: min: 0, max: 10413.7172, sum: 871796.7158, avg: 6810.9118"}
+{"id":"hcfstatement.cashflow_avail_senior_debt","value":"hcfstatement.cashflow_avail_senior_debt (183 values): [0]: 0, [45]: 0, [91]: 8358.4859, [137]: 8447.3851, [182]: 0 | Stats: min: 0, max: 10413.7172, sum: 833088.4192, avg: 8248.4002"}
+{"id":"cf_avail_dsra","value":"cf_avail_dsra (183 values): [0]: 0, [45]: 0, [91]: 3801.262, [137]: 8447.3851, [182]: 0 | Stats: min: 0, max: 10413.7172, sum: 519117.979, avg: 5139.782"}
+{"id":"cashflow_avail_shln","value":"cashflow_avail_shln (183 values): [0]: 0, [45]: 0, [91]: 3801.262, [137]: 8447.3851, [182]: 0 | Stats: min: 0, max: 10413.7172, sum: 519117.979, avg: 5139.782"}
+{"id":"cashflow_avail_shcap_redemption","value":"cashflow_avail_shcap_redemption (183 values): [0]: 0, [45]: 0, [91]: 3801.262, [137]: 8447.3851, [182]: 0 | Stats: min: 0, max: 10413.7172, sum: 519117.979, avg: 5139.782"}
+{"id":"cf_avail_divd","value":"cf_avail_divd (183 values): [0]: 0, [45]: 0, [91]: 3801.262, [137]: 8447.3851, [182]: 0 | Stats: min: -106323.4297, max: 10413.7172, sum: 403751.0288, avg: 3997.5349"}
+{"id":"net_cash_flow","value":"net_cash_flow (183 values): [0]: 0, [45]: 0, [91]: 401.3937, [137]: 3693.8224, [182]: 0 | Stats: min: -111001.0771, max: 4574.5572, sum: -0, avg: -0"}
+{"id":"non_cur_ast","value":"non_cur_ast (183 values): [0]: 0, [45]: 350623.5125, [91]: 207561.6189, [137]: 37064.5748, [182]: 0 | Stats: min: 0, max: 370645.748, sum: 2.65e+7, avg: 186680.7363"}
+{"id":"current_assets","value":"current_assets (183 values): [0]: 0, [45]: 2927.7923, [91]: 30341.1981, [137]: 82772.9778, [182]: 0 | Stats: min: 0, max: 116370.6751, sum: 3.21e+6, avg: 25310.8336"}
+{"id":"total_assets","value":"total_assets (183 values): [0]: 0, [45]: 353551.3048, [91]: 237902.817, [137]: 119837.5526, [182]: 0 | Stats: min: 0, max: 373573.5403, sum: 2.97e+7, avg: 207854.1288"}
+{"id":"tot_liab","value":"tot_liab (183 values): [0]: 0, [45]: 353551.3048, [91]: 237902.817, [137]: 119837.5526, [182]: 0 | Stats: min: 0, max: 373573.5403, sum: 2.97e+7, avg: 207854.1288"}
 {"id":"summ_bs","value":0}
 {"id":"bs","value":"bs (391 values): [0]: 0, [97]: 0, [195]: , [293]: , [390]:  | Stats: min: 0, max: 0, sum: 0"}
 {"id":"bs_difference","value":"bs_difference (183 values): [0]: 0, [45]: 0, [91]: 0, [137]: 0, [182]: 0 | Stats: min: 0, max: 0, sum: 0"}
@@ -127,8 +128,13 @@
 {"id":"hoverheadassumptions.rnt_surface_water_drainage_1","value":6.55}
 {"id":"hoverheadassumptions.telephones_bnkchrg_1","value":6}
 {"id":"hoverheadassumptions.bank_charges_1","value":2.5}
+{"id":"lease_cst_const_ann_1","value":30}
+{"id":"lease_cst_ops_ann_1","value":50}
+{"id":"lease_rev_share_base_1","value":0.015}
+{"id":"lease_rev_share_higher_1","value":0.025}
+{"id":"lease_rev_threshold_qtr_1","value":10000}
 {"id":"ar_lag_2","value":1}
-{"id":"ap_lag_2","value":1}
+{"id":"ap_lag_2","value":2}
 {"id":"eq_invst_prof_switch_1","value":2}
 {"id":"input_leverage_1","value":0.75}
 {"id":"sizing_method_1","value":1}
@@ -155,26 +161,26 @@
 {"id":"small_negative_val_irr","value":0}
 {"id":"input_row_template_relocation_macro_1","value":0}
 {"id":"cst","value":"cst (183 values): [0]: , [45]: 0.022, [91]: , [137]: , [182]:  | Stats: min: 0.022, max: 0.1, sum: 1, avg: 0.0238"}
-{"id":"invst_cashflow","value":"invst_cashflow (183 values): [0]: 0, [45]: -2299.2705, [91]: 0, [137]: 0, [182]: 0 | Stats: min: -10399.4711, max: 0, sum: -108708.2114, avg: -2528.0979"}
-{"id":"blended_returns","value":"blended_returns (183 values): [0]: 0, [45]: 0, [91]: 3598.9766, [137]: 5052.641, [182]: 0 | Stats: min: 0, max: 111245.3949, sum: 534267.7424, avg: 5289.7796"}
-{"id":"cashflow","value":"cashflow (183 values): [0]: 0, [45]: -2299.2705, [91]: 3598.9766, [137]: 5052.641, [182]: 0 | Stats: min: -10399.4711, max: 111245.3949, sum: 425559.531, avg: 2955.2745"}
-{"id":"equity_irr","value":0.111069}
-{"id":"cfads_restricted_debt_term","value":"cfads_restricted_debt_term (183 values): [0]: 0, [45]: 0, [91]: 8610.6232, [137]: 0, [182]: 0 | Stats: min: 0, max: 10235.3251, sum: 596896.8835, avg: 8290.2345"}
-{"id":"rolling_pv_cfads_over_debt_term","value":"rolling_pv_cfads_over_debt_term (183 values): [0]: 352127.7799, [45]: 409873.4827, [91]: 225540.1172, [137]: 0, [182]: 0 | Stats: min: 0, max: 412656.2201, sum: 3.61e+7, avg: 303074.1986"}
-{"id":"rolling_llcr","value":"rolling_llcr (183 values): [0]: na, [45]: na, [91]: 1.8208, [137]: na, [182]: na | Stats: min: 1.8176, max: 1.844, sum: 131.1402, avg: 1.8214"}
-{"id":"minimum_llcr","value":1.817614}
-{"id":"senior_pos","value":"senior_pos (183 values): [0]: 0, [45]: 0, [91]: 4737.3219, [137]: 0, [182]: 0 | Stats: min: 0, max: 5631.1871, sum: 324912.6423, avg: 4512.6756"}
-{"id":"historic_dscr","value":"historic_dscr (183 values): [0]: na, [45]: na, [91]: 1.8176, [137]: na, [182]: na | Stats: min: 1.7929, max: 2.2589, sum: 132.5564, avg: 1.8411"}
-{"id":"min_historic_dscr","value":1.792859}
-{"id":"avg_historic_dscr","value":1.841061}
-{"id":"senior_cashflow","value":"senior_cashflow (183 values): [0]: 0, [45]: -3884.3481, [91]: 4737.3219, [137]: 0, [182]: 0 | Stats: min: -21200.5289, max: 5631.1871, sum: 127254.5185, avg: 1106.561"}
-{"id":"senior","value":0.0457}
-{"id":"hcapitalizedfinancingcst.tot","value":26128.085756}
-{"id":"tot_cst","value":371028.085756}
-{"id":"hdeprfixedast.pos","value":"hdeprfixedast.pos (183 values): [0]: 0, [45]: 0, [91]: 3710.2809, [137]: 3710.2809, [182]: 0 | Stats: min: 0, max: 3710.2809, sum: 371028.0858, avg: 3710.2809"}
-{"id":"fixed_ast_depr","value":"fixed_ast_depr (183 values): [0]: 0, [45]: 0, [91]: -3710.2809, [137]: -3710.2809, [182]: 0 | Stats: min: -3710.2809, max: 0, sum: -371028.0858, avg: -3710.2809"}
-{"id":"hfixedastbal.beg","value":"hfixedastbal.beg (183 values): [0]: 0, [45]: 341271.1752, [91]: 211486.0089, [137]: 40813.0894, [182]: 0 | Stats: min: 0, max: 371028.0858, sum: 2.65e+7, avg: 186850.8014"}
-{"id":"fixed_ast_bal","value":"fixed_ast_bal (183 values): [0]: 0, [45]: 350968.0621, [91]: 207775.728, [137]: 37102.8086, [182]: 0 | Stats: min: 0, max: 371028.0858, sum: 2.65e+7, avg: 186850.8014"}
+{"id":"invst_cashflow","value":"invst_cashflow (183 values): [0]: 0, [45]: -2435.8139, [91]: 0, [137]: 0, [182]: 0 | Stats: min: -11055.7343, max: 0, sum: -115366.9503, avg: -2682.9523"}
+{"id":"blended_returns","value":"blended_returns (183 values): [0]: 0, [45]: 0, [91]: 3399.8684, [137]: 4753.5627, [182]: 0 | Stats: min: 0, max: 120044.5977, sum: 519117.979, avg: 5139.782"}
+{"id":"cashflow","value":"cashflow (183 values): [0]: 0, [45]: -2435.8139, [91]: 3399.8684, [137]: 4753.5627, [182]: 0 | Stats: min: -11055.7343, max: 120044.5977, sum: 403751.0288, avg: 2803.8266"}
+{"id":"equity_irr","value":0.102118}
+{"id":"cfads_restricted_debt_term","value":"cfads_restricted_debt_term (183 values): [0]: 0, [45]: 0, [91]: 8358.4859, [137]: 0, [182]: 0 | Stats: min: 0, max: 9916.7445, sum: 581577.8005, avg: 8077.4695"}
+{"id":"rolling_pv_cfads_over_debt_term","value":"rolling_pv_cfads_over_debt_term (183 values): [0]: 343507.5489, [45]: 399839.6135, [91]: 218984.3253, [137]: 0, [182]: 0 | Stats: min: 0, max: 402554.2283, sum: 3.51e+7, avg: 295069.4825"}
+{"id":"rolling_llcr","value":"rolling_llcr (183 values): [0]: na, [45]: na, [91]: 1.8373, [137]: na, [182]: na | Stats: min: 1.8352, max: 1.8588, sum: 132.3173, avg: 1.8377"}
+{"id":"minimum_llcr","value":1.835201}
+{"id":"senior_pos","value":"senior_pos (183 values): [0]: 0, [45]: 0, [91]: 4557.2239, [137]: 0, [182]: 0 | Stats: min: 0, max: 5403.6295, sum: 313970.4401, avg: 4360.7006"}
+{"id":"historic_dscr","value":"historic_dscr (183 values): [0]: na, [45]: na, [91]: 1.8341, [137]: na, [182]: na | Stats: min: 1.8074, max: 2.2895, sum: 133.5799, avg: 1.8553"}
+{"id":"min_historic_dscr","value":1.807446}
+{"id":"avg_historic_dscr","value":1.855277}
+{"id":"senior_cashflow","value":"senior_cashflow (183 values): [0]: 0, [45]: -3744.6714, [91]: 4557.2239, [137]: 0, [182]: 0 | Stats: min: -20546.7657, max: 5403.6295, sum: 123040.6871, avg: 1069.919"}
+{"id":"senior","value":0.045898}
+{"id":"hcapitalizedfinancingcst.tot","value":25640.748}
+{"id":"tot_cst","value":370645.748}
+{"id":"hdeprfixedast.pos","value":"hdeprfixedast.pos (183 values): [0]: 0, [45]: 0, [91]: 3706.4575, [137]: 3706.4575, [182]: 0 | Stats: min: 0, max: 3706.4575, sum: 370645.748, avg: 3706.4575"}
+{"id":"fixed_ast_depr","value":"fixed_ast_depr (183 values): [0]: 0, [45]: 0, [91]: -3706.4575, [137]: -3706.4575, [182]: 0 | Stats: min: -3706.4575, max: 0, sum: -370645.748, avg: -3706.4575"}
+{"id":"hfixedastbal.beg","value":"hfixedastbal.beg (183 values): [0]: 0, [45]: 340945.1292, [91]: 211268.0764, [137]: 40771.0323, [182]: 0 | Stats: min: 0, max: 370645.748, sum: 2.65e+7, avg: 186680.7363"}
+{"id":"fixed_ast_bal","value":"fixed_ast_bal (183 values): [0]: 0, [45]: 350623.5125, [91]: 207561.6189, [137]: 37064.5748, [182]: 0 | Stats: min: 0, max: 370645.748, sum: 2.65e+7, avg: 186680.7363"}
 {"id":"strt_mo","value":16}
 {"id":"duration_mos","value":24}
 {"id":"hrampup.fct","value":"hrampup.fct (183 values): [0]: 0, [45]: 1, [91]: 1, [137]: 1, [182]: 0 | Stats: min: 0, max: 1, sum: 115.5, avg: 0.9094"}
@@ -215,24 +221,28 @@
 {"id":"rnt_surface_water_drainage","value":"rnt_surface_water_drainage (183 values): [0]: 0, [45]: 0, [91]: 2.3137, [137]: 3.1117, [182]: 0 | Stats: min: 0, max: 3.2693, sum: 245.4539, avg: 2.4545"}
 {"id":"telephones_bnkchrg","value":"telephones_bnkchrg (183 values): [0]: 0, [45]: 0, [91]: 2.1195, [137]: 2.8504, [182]: 0 | Stats: min: 0, max: 2.9947, sum: 224.8433, avg: 2.2484"}
 {"id":"bank_charges","value":"bank_charges (183 values): [0]: 0, [45]: 0, [91]: 0.8831, [137]: 1.1877, [182]: 0 | Stats: min: 0, max: 1.2478, sum: 93.6847, avg: 0.9368"}
-{"id":"overheads","value":"overheads (183 values): [0]: 0, [45]: 0, [91]: 1400.9, [137]: 1884.0547, [182]: 0 | Stats: min: 0, max: 1979.435, sum: 148614.659, avg: 1486.1466"}
-{"id":"htotopexpd.pos","value":"htotopexpd.pos (183 values): [0]: 0, [45]: 174.6318, [91]: 4768.381, [137]: 6403.0017, [182]: 0 | Stats: min: 0, max: 6737.5975, sum: 507937.1706, avg: 3999.5053"}
-{"id":"tot_op_expd","value":"tot_op_expd (183 values): [0]: 0, [45]: -174.6318, [91]: -4768.381, [137]: -6403.0017, [182]: 0 | Stats: min: -6737.5975, max: 0, sum: -507937.1706, avg: -3999.5053"}
+{"id":"lease_cst_fixed","value":"lease_cst_fixed (183 values): [0]: 0, [45]: 0, [91]: 17.6622, [137]: 23.7537, [182]: 0 | Stats: min: 0, max: 24.9562, sum: 1873.6939, avg: 18.7369"}
+{"id":"lease_cst_rev_base","value":"lease_cst_rev_base (183 values): [0]: 0, [45]: 0, [91]: 150, [137]: 150, [182]: 0 | Stats: min: 0, max: 150, sum: 15000, avg: 150"}
+{"id":"lease_cst_rev_excess","value":"lease_cst_rev_excess (183 values): [0]: 0, [45]: 0, [91]: 84.4751, [137]: 129.1481, [182]: 0 | Stats: min: 0, max: 167.7136, sum: 9043.6397, avg: 90.4364"}
+{"id":"lease_cst_total","value":"lease_cst_total (183 values): [0]: 0, [45]: 0, [91]: 252.1373, [137]: 302.9017, [182]: 0 | Stats: min: 0, max: 339.7712, sum: 25917.3337, avg: 259.1733"}
+{"id":"overheads","value":"overheads (183 values): [0]: 0, [45]: 0, [91]: 1653.0372, [137]: 2186.9564, [182]: 0 | Stats: min: 0, max: 2307.111, sum: 174531.9927, avg: 1745.3199"}
+{"id":"htotopexpd.pos","value":"htotopexpd.pos (183 values): [0]: 0, [45]: 174.6318, [91]: 5020.5182, [137]: 6705.9035, [182]: 0 | Stats: min: 0, max: 7065.2735, sum: 533854.5043, avg: 4203.5788"}
+{"id":"tot_op_expd","value":"tot_op_expd (183 values): [0]: 0, [45]: -174.6318, [91]: -5020.5182, [137]: -6705.9035, [182]: 0 | Stats: min: -7065.2735, max: 0, sum: -533854.5043, avg: -4203.5788"}
 {"id":"ar_bal","value":"ar_bal (183 values): [0]: 0, [45]: 2927.7923, [91]: 4459.668, [137]: 5055.3079, [182]: 0 | Stats: min: 0, max: 5569.5143, sum: 497820.8275, avg: 3919.849"}
 {"id":"movement_ar","value":"movement_ar (183 values): [0]: 0, [45]: 94.4449, [91]: 0, [137]: 123.3002, [182]: 0 | Stats: min: -5369.598, max: 888.907, sum: -0, avg: -0"}
-{"id":"ap_bal","value":"ap_bal (183 values): [0]: 0, [45]: 174.6318, [91]: 1589.4603, [137]: 2134.3339, [182]: 0 | Stats: min: 0, max: 2245.8658, sum: 171058.2607, avg: 1346.9154"}
-{"id":"movement_ap","value":"movement_ap (183 values): [0]: 0, [45]: 5.6333, [91]: 0, [137]: 52.0569, [182]: 0 | Stats: min: -2245.8658, max: 1033.0116, sum: 0, avg: 0"}
-{"id":"net_working_cap_movement","value":"net_working_cap_movement (183 values): [0]: 0, [45]: -88.8116, [91]: 0, [137]: -71.2433, [182]: 0 | Stats: min: -296.0388, max: 3123.7322, sum: -0, avg: -0"}
-{"id":"op_cashflow","value":"op_cashflow (183 values): [0]: 0, [45]: 2664.3489, [91]: 0, [137]: 0, [182]: 0 | Stats: min: 0, max: 2753.1605, sum: 38533.6649, avg: 1482.064"}
-{"id":"sources_of_cash","value":"sources_of_cash (183 values): [0]: 0, [45]: 9696.8869, [91]: 0, [137]: 0, [182]: 0 | Stats: min: 0, max: 31807.7732, sum: 371028.0858, avg: 8628.5601"}
-{"id":"uses_of_cash","value":"uses_of_cash (183 values): [0]: 0, [45]: 9696.8869, [91]: 0, [137]: 0, [182]: 0 | Stats: min: 0, max: 31807.7732, sum: 371028.0858, avg: 8628.5601"}
+{"id":"ap_bal","value":"ap_bal (183 values): [0]: 0, [45]: 349.2636, [91]: 3347.0122, [137]: 4470.6023, [182]: 0 | Stats: min: 0, max: 4710.1823, sum: 359394.7439, avg: 2829.8799"}
+{"id":"movement_ap","value":"movement_ap (183 values): [0]: 0, [45]: 11.2666, [91]: 0, [137]: 110.6651, [182]: 0 | Stats: min: -4710.1823, max: 2199.1655, sum: 0, avg: 0"}
+{"id":"net_working_cap_movement","value":"net_working_cap_movement (183 values): [0]: 0, [45]: -83.1783, [91]: 0, [137]: -12.6351, [182]: 0 | Stats: min: -277.2611, max: 1310.2585, sum: -0, avg: -0"}
+{"id":"op_cashflow","value":"op_cashflow (183 values): [0]: 0, [45]: 2669.9821, [91]: 0, [137]: 0, [182]: 0 | Stats: min: 0, max: 2747.5272, sum: 38708.2967, avg: 1433.6406"}
+{"id":"sources_of_cash","value":"sources_of_cash (183 values): [0]: 0, [45]: 9678.3833, [91]: 0, [137]: 0, [182]: 0 | Stats: min: 0, max: 31809.9097, sum: 370645.748, avg: 8619.6686"}
+{"id":"uses_of_cash","value":"uses_of_cash (183 values): [0]: 0, [45]: 9678.3833, [91]: 0, [137]: 0, [182]: 0 | Stats: min: 0, max: 31809.9097, sum: 370645.748, avg: 8619.6686"}
 {"id":"summ_sources_chk","value":0}
 {"id":"sources_chk","value":"sources_chk (391 values): [0]: 0, [97]: 0, [195]: , [293]: , [390]:  | Stats: min: 0, max: 0, sum: 0"}
 {"id":"sources_difference","value":"sources_difference (183 values): [0]: 0, [45]: 0, [91]: 0, [137]: 0, [182]: 0 | Stats: min: 0, max: 0, sum: 0"}
-{"id":"cashflow_avail_senior_debt","value":"cashflow_avail_senior_debt (297 values): [0]: 0, [74]: 7759.116, [148]: 3123.7322, [222]: 0, [296]: 0 | Stats: min: 0, max: 10753.4884, sum: 859180.3846, avg: 8506.7365"}
-{"id":"cashflow_avail_senior_debt_2","value":"cashflow_avail_senior_debt_2 (183 values): [0]: 0, [45]: 0, [91]: 8610.6232, [137]: 8691.6786, [182]: 0 | Stats: min: 0, max: 10753.4884, sum: 859180.3846, avg: 8506.7365"}
+{"id":"cashflow_avail_senior_debt","value":"cashflow_avail_senior_debt (297 values): [0]: 0, [74]: 7544.5249, [148]: 659.4157, [222]: 0, [296]: 0 | Stats: min: 0, max: 10413.7172, sum: 833088.4192, avg: 8248.4002"}
+{"id":"cashflow_avail_senior_debt_2","value":"cashflow_avail_senior_debt_2 (183 values): [0]: 0, [45]: 0, [91]: 8358.4859, [137]: 8447.3851, [182]: 0 | Stats: min: 0, max: 10413.7172, sum: 833088.4192, avg: 8248.4002"}
 {"id":"cashflow_avail_senior_debt_1","value":"cashflow_avail_senior_debt_1 (114 values): [0]: 0, [28]: 0, [57]: 0, [85]: 0, [113]: 0 | Stats: min: 0, max: 0, sum: 0"}
-{"id":"prj_cst_financed","value":"prj_cst_financed (183 values): [0]: 0, [45]: 7032.538, [91]: 0, [137]: 0, [182]: 0 | Stats: min: 0, max: 31807.7732, sum: 332494.4209, avg: 7732.4284"}
+{"id":"prj_cst_financed","value":"prj_cst_financed (183 values): [0]: 0, [45]: 7008.4012, [91]: 0, [137]: 0, [182]: 0 | Stats: min: 0, max: 31809.9097, sum: 331937.4513, avg: 7719.4756"}
 {"id":"Solve!F44","value":[0,0]}
 {"id":"cashflow_avail_senior_debt_chk_2","value":"cashflow_avail_senior_debt_chk_2 (183 values): [0]: 0, [45]: 0, [91]: 0, [137]: 0, [182]: 0 | Stats: min: 0, max: 0, sum: 0"}
 {"id":"cashflow_avail_senior_debt_chk_1","value":"cashflow_avail_senior_debt_chk_1 (114 values): [0]: 0, [28]: 0, [57]: 0, [85]: 0, [113]: 0 | Stats: min: 0, max: 0, sum: 0"}
